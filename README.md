@@ -75,5 +75,5 @@
 <div align="center">
 <sub>🔧 Built on a workbench in Istanbul · last tightened: Nov 2026</sub>
 <br><br>
-<img src="https://visitcount.itsvg.in/api?id=MahmutFurkanYildirim&icon=0&color=0" />
+<img src="https://komarev.com/ghpvc/?username=MahmutFurkanYildirim&label=visitors&color=F5792A&style=flat-square" alt="visitors" />
 </div>
