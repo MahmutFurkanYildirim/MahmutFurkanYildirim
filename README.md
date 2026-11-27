@@ -18,16 +18,18 @@
 > My portfolio is literally a workbench — so is this page. Here's what's lying on it right now.
 
 ```text
-┌─ ON THE BENCH ───────────────────────────────────────────────┐
-│  🏭  Factory ERP          React frontend + ASP.NET Core API  │
-│  🎮  SkanHorror           4-player co-op horror · UE5 / C++  │
-│  📖  Interactive story    branching visual novel · Android   │
-├─ SHIPPED ────────────────────────────────────────────────────┤
-│  📱  Emsile Arkadaşı      Arabic morphology · Google Play    │
-│  📱  Bina                 Arabic verb conjugation · Android  │
-├─ IN THE DRAWER ──────────────────────────────────────────────┤
-│  🧊  Blender add-ons · 🌐 hospital appointment API (.NET)     │
-└──────────────────────────────────────────────────────────────┘
+┌─ ON THE BENCH ─────────────
+│  🏭  Factory ERP          React frontend + ASP.NET Core API
+│  🎮  SkanHorror           4-player co-op horror · UE5 / C++
+│  📖  Interactive story    branching visual novel · Android
+│
+├─ SHIPPED ──────────────────
+│  📱  Emsile Arkadaşı      Arabic morphology · Google Play
+│  📱  Bina                 Arabic verb conjugation · Android
+│
+├─ IN THE DRAWER ────────────
+│  🧊  Blender add-ons      🌐  hospital appointment API (.NET)
+└────────────────────────────
 ```
 
 ### 🧰 Tools I reach for
