@@ -1,9 +1,7 @@
 <!-- ───────────── HEADER ───────────── -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=F5792A&center=true&vCenter=true&width=620&lines=Hi%2C+I'm+Mahmut+Furkan+%F0%9F%91%8B;I+build+backends%2C+Android+apps+%26+games;Currently+tinkering+in+Istanbul+%F0%9F%9B%A0%EF%B8%8F" alt="typing intro" />
-
-**Software developer** · backend, Android & the occasional game nobody asked for
+<img src="https://raw.githubusercontent.com/MahmutFurkanYildirim/MahmutFurkanYildirim/output/workbench.svg" width="100%" alt="Mahmut Furkan's workbench" />
 
 [![Website](https://img.shields.io/badge/mahmutfurkanyildirim.com-111?style=flat-square&logo=firefoxbrowser&logoColor=F5792A)](https://mahmutfurkanyildirim.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/furkanyıldırım9/)
@@ -12,25 +10,6 @@
 </div>
 
 ---
-
-### 🛠️ The workbench
-
-> My portfolio is literally a workbench — so is this page. Here's what's lying on it right now.
-
-```text
-┌─ ON THE BENCH ─────────────
-│  🏭  Factory ERP          React frontend + ASP.NET Core API
-│  🎮  SkanHorror           4-player co-op horror · UE5 / C++
-│  📖  Interactive story    branching visual novel · Android
-│
-├─ SHIPPED ──────────────────
-│  📱  Emsile Arkadaşı      Arabic morphology · Google Play
-│  📱  Bina                 Arabic verb conjugation · Android
-│
-├─ IN THE DRAWER ────────────
-│  🧊  Blender add-ons      🌐  hospital appointment API (.NET)
-└────────────────────────────
-```
 
 ### 🧰 Tools I reach for
 
@@ -55,18 +34,13 @@
 
 ---
 
-### 📈 Activity
+### 🐭 Meanwhile, on the contribution graph…
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=MahmutFurkanYildirim&show_icons=true&hide_border=true&bg_color=111111&title_color=F5792A&icon_color=F5792A&text_color=c9d1d9" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MahmutFurkanYildirim&layout=compact&hide_border=true&bg_color=111111&title_color=F5792A&text_color=c9d1d9" height="165"/>
+<img src="https://raw.githubusercontent.com/MahmutFurkanYildirim/MahmutFurkanYildirim/output/fox-mouse.svg" width="100%" alt="a mouse eating my contribution graph, chased by a fox" />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MahmutFurkanYildirim/MahmutFurkanYildirim/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MahmutFurkanYildirim/MahmutFurkanYildirim/output/github-snake.svg" />
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/MahmutFurkanYildirim/MahmutFurkanYildirim/output/github-snake-dark.svg" width="95%" />
-</picture>
+<img src="https://raw.githubusercontent.com/MahmutFurkanYildirim/MahmutFurkanYildirim/output/workbench-log.svg" width="340" alt="workbench log" />
 
 </div>
 
