@@ -1,9 +1,9 @@
-name: Generate snake
+name: Workbench
 
 on:
   schedule:
     - cron: "0 0 * * *"   # her gün 03:00 (İstanbul)
-  workflow_dispatch:       # Actions sekmesinden elle çalıştırmak için
+  workflow_dispatch:
   push:
     branches: [main]
 
@@ -11,17 +11,18 @@ permissions:
   contents: write
 
 jobs:
-  generate:
+  build:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate snake SVGs
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg?color_snake=#F5792A
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#F5792A
+      - uses: actions/checkout@v4
+
+      - name: Build workbench SVGs
+        run: python3 scripts/workbench.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+          OUT_DIR: dist
 
       - name: Push to output branch
         uses: crazy-max/ghaction-github-pages@v4
