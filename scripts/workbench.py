@@ -211,7 +211,7 @@ def chase(cal):
         cells.append((x, y, lvl))
         if lvl:
             targets.append((x + 5.5, y + 5.5, len(cells) - 1))
-    ncols = cells[-1][0] // C + 1
+    ncols = (cells[-1][0] - X0) // C + 1
     W = X0 * 2 + (cells[-1][0] - X0) + C
     H = Y0 + 7 * C + 40
 
