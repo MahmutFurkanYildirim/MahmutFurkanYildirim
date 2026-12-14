@@ -53,9 +53,9 @@
  <text font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace" font-size="12.5" fill="#2b2218">
   <tspan x="38" y="30" font-weight="700">on the bench today:</tspan>
   <tspan x="38" y="52">→ factory ERP (React + .NET)</tspan>
-  <tspan x="38" y="72">→ SkanHorror · UE5 / C++</tspan>
+  <tspan x="38" y="72">→ co-op horror · UE5 / C++</tspan>
   <tspan x="38" y="92">→ Emsile &amp; Bina · Kotlin</tspan>
-  <tspan x="38" y="112">→ fox &amp; mouse shorts</tspan>
+  <tspan x="38" y="112">→ CM nostalgia game · Godot</tspan>
   <tspan x="38" y="132" fill="#8a7a63">// always: more coffee</tspan></text>
  <rect x="95" y="-9" width="64" height="18" fill="#f5ecd0" opacity=".75" transform="rotate(3 127 0)"/></g>
 

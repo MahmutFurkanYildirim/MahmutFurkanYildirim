@@ -29,7 +29,6 @@ I build the tools a factory runs on — and apps for niches nobody else bothered
 
 I like building **tools people actually use at work** — barcode terminals, ERP screens, the boring-but-critical stuff.<br>
 My Android apps are about **Arabic grammar**, a niche nobody else seemed to be filling.<br>
-I learn by making: to understand data structures, I started an **animated series with a fox and a mouse**.<br>
 Open to collaborating on **backend** and **mobile** projects → just send a mail.
 
 </details>
