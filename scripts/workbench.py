@@ -80,7 +80,7 @@ def hero():
   <tspan x="38" y="72">→ co-op horror · UE5 / C++</tspan>
   <tspan x="38" y="92">→ Emsile &amp; Bina · Kotlin</tspan>
   <tspan x="38" y="112">→ CM nostalgia game · Godot</tspan>
-  <tspan x="38" y="132" fill="#8a7a63">// always: more coffee</tspan></text>
+  <tspan x="38" y="132">→ Lodos · ship sim · UE5</tspan></text>
  <rect x="95" y="-9" width="64" height="18" fill="#f5ecd0" opacity=".75" transform="rotate(3 127 0)"/></g>
 
 <!-- barcode scanner + label (ERP terminals) -->
